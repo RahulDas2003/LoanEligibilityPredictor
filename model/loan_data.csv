@@ -1,0 +1,201 @@
+Age,Income,Education,CreditScore,Employment,LoanApproved
+28,29305,Not Graduate,777,Self-employed,1
+22,112778,Not Graduate,725,Employed,0
+38,102719,Graduate,363,Unemployed,1
+36,27716,Not Graduate,511,Unemployed,0
+35,50007,Not Graduate,730,Unemployed,1
+29,28834,Graduate,698,Employed,0
+27,138675,Not Graduate,320,Employed,0
+55,24117,Graduate,689,Employed,0
+26,132674,Graduate,788,Unemployed,1
+58,63309,Not Graduate,306,Self-employed,1
+48,29287,Graduate,660,Employed,1
+23,87391,Graduate,605,Employed,1
+22,51195,Graduate,699,Employed,0
+26,56500,Not Graduate,729,Unemployed,1
+34,107684,Not Graduate,525,Self-employed,1
+35,83624,Graduate,799,Unemployed,1
+53,48080,Not Graduate,524,Unemployed,0
+59,90678,Graduate,579,Unemployed,1
+22,37342,Not Graduate,746,Employed,1
+56,114811,Not Graduate,797,Unemployed,1
+33,142619,Not Graduate,329,Self-employed,1
+55,135655,Graduate,698,Self-employed,1
+47,94847,Graduate,644,Self-employed,1
+35,95525,Not Graduate,714,Self-employed,1
+49,81953,Not Graduate,469,Unemployed,0
+58,51850,Graduate,778,Self-employed,0
+38,122841,Graduate,430,Self-employed,1
+21,81993,Not Graduate,846,Unemployed,0
+31,125840,Graduate,327,Unemployed,1
+48,73354,Not Graduate,703,Employed,0
+42,44957,Graduate,327,Unemployed,1
+38,32363,Not Graduate,385,Unemployed,1
+30,32704,Not Graduate,738,Employed,1
+34,106374,Graduate,438,Employed,1
+42,76498,Graduate,772,Unemployed,0
+27,66438,Graduate,486,Employed,1
+26,75519,Graduate,351,Self-employed,0
+45,73883,Graduate,566,Unemployed,0
+27,81213,Not Graduate,688,Employed,1
+43,133224,Graduate,635,Employed,0
+43,115561,Not Graduate,516,Employed,1
+59,27100,Graduate,765,Employed,0
+37,108259,Graduate,634,Unemployed,1
+23,105649,Not Graduate,645,Employed,0
+50,148996,Not Graduate,688,Employed,0
+55,104696,Graduate,584,Employed,1
+28,32899,Not Graduate,731,Self-employed,0
+45,27944,Graduate,558,Self-employed,0
+26,72772,Graduate,383,Unemployed,1
+56,115448,Graduate,781,Unemployed,1
+39,64473,Not Graduate,319,Self-employed,1
+60,124935,Not Graduate,353,Self-employed,1
+44,132941,Graduate,658,Employed,0
+57,34322,Graduate,529,Employed,1
+33,52591,Graduate,370,Self-employed,1
+25,45112,Graduate,341,Unemployed,1
+23,44931,Not Graduate,331,Self-employed,1
+35,90292,Graduate,553,Unemployed,0
+39,78800,Graduate,504,Self-employed,0
+26,38373,Not Graduate,320,Employed,0
+35,75296,Not Graduate,456,Unemployed,1
+27,44050,Graduate,544,Employed,0
+45,56509,Not Graduate,429,Self-employed,0
+38,80637,Graduate,784,Unemployed,1
+50,52742,Graduate,417,Unemployed,0
+44,134620,Not Graduate,523,Unemployed,0
+31,141014,Graduate,776,Employed,1
+44,29880,Not Graduate,562,Self-employed,0
+43,78082,Graduate,677,Employed,1
+34,125909,Graduate,471,Unemployed,0
+38,132898,Not Graduate,417,Employed,0
+25,132193,Not Graduate,467,Unemployed,1
+59,92132,Not Graduate,618,Employed,0
+31,32833,Graduate,410,Self-employed,1
+55,26630,Graduate,326,Employed,1
+36,105477,Graduate,619,Employed,1
+31,90855,Graduate,684,Employed,1
+50,129579,Not Graduate,706,Employed,0
+45,21934,Not Graduate,503,Self-employed,0
+38,147008,Not Graduate,377,Unemployed,1
+56,32224,Graduate,548,Unemployed,0
+35,141420,Not Graduate,404,Unemployed,0
+41,118771,Not Graduate,608,Self-employed,0
+24,131240,Not Graduate,423,Self-employed,0
+35,50982,Not Graduate,342,Employed,1
+23,41798,Graduate,655,Self-employed,0
+41,73269,Graduate,845,Unemployed,1
+46,83653,Not Graduate,738,Self-employed,0
+38,83092,Graduate,679,Unemployed,0
+25,48016,Not Graduate,370,Self-employed,1
+34,133331,Graduate,818,Self-employed,1
+57,72565,Graduate,649,Unemployed,1
+41,138284,Not Graduate,312,Unemployed,1
+34,27685,Not Graduate,730,Self-employed,0
+52,41579,Not Graduate,801,Self-employed,1
+46,69672,Not Graduate,408,Employed,1
+50,20282,Graduate,743,Unemployed,0
+30,149146,Not Graduate,670,Employed,0
+37,71173,Graduate,770,Self-employed,1
+29,54760,Not Graduate,456,Unemployed,1
+36,141440,Graduate,745,Self-employed,1
+56,122769,Not Graduate,480,Unemployed,1
+55,122908,Graduate,834,Self-employed,1
+37,79638,Graduate,576,Employed,1
+58,57388,Not Graduate,795,Employed,1
+48,75444,Not Graduate,776,Employed,0
+58,111303,Graduate,746,Unemployed,1
+46,145477,Not Graduate,574,Unemployed,1
+44,115748,Not Graduate,630,Unemployed,0
+35,122676,Graduate,551,Employed,0
+29,92845,Not Graduate,388,Unemployed,1
+53,106752,Not Graduate,585,Self-employed,1
+52,114163,Not Graduate,761,Unemployed,1
+26,83788,Not Graduate,549,Employed,1
+24,40289,Not Graduate,775,Employed,0
+28,44890,Not Graduate,688,Self-employed,1
+30,58890,Graduate,644,Unemployed,1
+31,48534,Graduate,329,Unemployed,0
+48,146970,Not Graduate,806,Self-employed,0
+59,27665,Not Graduate,632,Self-employed,1
+25,95914,Graduate,486,Employed,1
+45,116434,Not Graduate,799,Unemployed,0
+45,91066,Not Graduate,517,Self-employed,1
+59,27989,Graduate,663,Unemployed,0
+50,118038,Not Graduate,564,Self-employed,0
+54,61104,Not Graduate,648,Employed,1
+37,27492,Graduate,586,Self-employed,0
+56,26572,Not Graduate,582,Self-employed,0
+21,96569,Not Graduate,310,Self-employed,0
+28,82493,Not Graduate,829,Self-employed,1
+55,85909,Not Graduate,495,Self-employed,1
+38,140505,Not Graduate,387,Unemployed,0
+42,131767,Graduate,547,Employed,1
+28,89615,Not Graduate,716,Employed,0
+39,40635,Graduate,800,Self-employed,0
+48,27455,Graduate,546,Self-employed,1
+31,145931,Not Graduate,787,Unemployed,1
+50,86562,Not Graduate,802,Self-employed,1
+21,30500,Graduate,758,Self-employed,0
+37,131587,Graduate,317,Unemployed,0
+53,44356,Not Graduate,395,Self-employed,0
+32,28981,Graduate,601,Unemployed,1
+53,97992,Graduate,526,Employed,1
+27,28907,Graduate,714,Self-employed,0
+40,108501,Graduate,549,Employed,1
+53,132960,Graduate,613,Self-employed,1
+59,50828,Graduate,677,Self-employed,1
+33,72923,Not Graduate,784,Self-employed,1
+30,35713,Graduate,843,Employed,0
+44,143416,Not Graduate,652,Self-employed,1
+31,136691,Not Graduate,735,Unemployed,0
+55,94668,Graduate,638,Employed,0
+54,52271,Not Graduate,660,Unemployed,0
+21,95880,Not Graduate,764,Unemployed,1
+59,97924,Not Graduate,577,Self-employed,1
+41,25209,Graduate,613,Self-employed,0
+52,101183,Graduate,557,Employed,1
+22,30745,Graduate,536,Employed,0
+28,74948,Graduate,423,Unemployed,1
+44,106163,Not Graduate,497,Self-employed,0
+40,96503,Graduate,623,Unemployed,1
+36,94085,Graduate,422,Self-employed,1
+24,88522,Not Graduate,848,Unemployed,1
+36,61467,Graduate,489,Self-employed,1
+57,142513,Graduate,496,Employed,1
+26,54179,Graduate,521,Employed,0
+26,46772,Not Graduate,795,Self-employed,0
+52,107782,Graduate,583,Unemployed,1
+25,113872,Not Graduate,837,Employed,0
+55,61180,Not Graduate,589,Self-employed,1
+29,51285,Not Graduate,402,Self-employed,0
+29,54814,Not Graduate,498,Unemployed,0
+51,71876,Not Graduate,603,Self-employed,1
+56,37154,Graduate,532,Employed,1
+31,108039,Not Graduate,669,Employed,1
+37,104607,Not Graduate,483,Unemployed,0
+54,59321,Not Graduate,609,Unemployed,0
+59,79929,Graduate,314,Employed,0
+48,61441,Not Graduate,846,Unemployed,0
+34,141768,Not Graduate,429,Employed,1
+55,118548,Graduate,580,Self-employed,1
+33,142648,Not Graduate,346,Unemployed,0
+40,29508,Not Graduate,355,Employed,0
+46,21220,Graduate,599,Unemployed,0
+44,80068,Not Graduate,429,Self-employed,0
+49,101416,Graduate,802,Employed,1
+54,93792,Not Graduate,405,Employed,1
+49,33104,Not Graduate,312,Employed,1
+28,29602,Not Graduate,591,Self-employed,1
+36,90468,Graduate,780,Employed,0
+35,47938,Graduate,790,Unemployed,1
+25,86307,Graduate,751,Employed,0
+42,54760,Graduate,648,Self-employed,1
+22,37361,Not Graduate,488,Unemployed,1
+58,142324,Graduate,352,Self-employed,1
+56,65745,Graduate,558,Unemployed,0
+35,135456,Graduate,789,Unemployed,1
+58,29016,Not Graduate,416,Self-employed,0
+35,135247,Not Graduate,366,Self-employed,1
+21,52018,Not Graduate,710,Self-employed,1
